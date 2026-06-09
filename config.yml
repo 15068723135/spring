@@ -1,0 +1,6 @@
+port: 3000
+upstream:
+  deepseek:
+    baseUrl: "https://api.deepseek.com/v1"
+    apiKey: "sk-d05f65e1406b47ceb5b8ee3ecaadb856"
+    model: "deepseek-chat"

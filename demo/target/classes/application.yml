@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: demo
+    
+  # 静态资源配置
+  web:
+    resources:
+      static-locations: classpath:/static/
+      
+# 日志配置
+logging:
+  level:
+    com.example.demo: DEBUG
